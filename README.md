@@ -5,6 +5,11 @@ Week 3 live-camera demonstration. The confirmed Team 7 topic is
 **Apple / Banana / Orange**. Keep these three class names when preparing the
 dataset and recording your demonstration.
 
+GitHub username: `creeds7483`. Intended repository destination:
+`https://github.com/creeds7483/peace-image-classifier`. Account verification,
+repository creation, and publication have not yet been confirmed. The
+project-local Git email remains `creedskart@gmail.com`.
+
 The included public dataset contains **60 images per class**. The locally
 trained model used **144 training images** and correctly classified **36 of 36
 held-out test images (100%)** in the workshop split. See `artifacts/metrics.json`
