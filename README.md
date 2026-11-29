@@ -12,6 +12,8 @@ This beginner project recognises **Apple, Banana and Orange**.
 4. Open [Week 3 live webcam](https://colab.research.google.com/drive/1-LT39iW0zRu6Qo5Y_YssGhSwpjjnGXJ9).
    Upload `model.pkl`, run the cells, and click **Start camera**. Click **Stop** when finished.
 
+The saved simple Week 2 notebook was executed in Colab under `creedskart@gmail.com`: 144 training images, 36 test images, and 36/36 correct predictions (100%).
+
 The `.ipynb` files in this repository also work independently when uploaded to Colab.
 They contain the teaching code, so you do not need to import `train.py` there.
 
@@ -59,3 +61,5 @@ three fruits. Physical camera testing remains to be done by the student.
 · [Original Week 3 notebook](https://colab.research.google.com/drive/19ArqvzJGDTBwiFlys0Q5yAOvkNkwI9I4)
 
 Both lessons use the same 64 × 64 colour preprocessing and plain pickle model.
+
+[Download all project files](https://github.com/creeds7483/peace-image-classifier/releases/download/v1.0.0/team7-peace-workshop.zip)
