@@ -1,0 +1,10 @@
+Classes: Apple, Banana, Orange
+Unique images: 180; duplicates excluded: 0
+Training images: 144; test images: 36
+Split: 80/20, stratified, seed 42
+Test accuracy: 100.00% (36/36)
+Confusion matrix (rows actual, columns predicted):
+[[12  0  0]
+ [ 0 12  0]
+ [ 0  0 12]]
+This score uses public white-background images, not a webcam test.

@@ -3,12 +3,17 @@
 Mihai Oltean, **Fruits-360 dataset**, 2017 onwards.
 
 - Source: https://github.com/fruits-360/fruits-360-100x100
-- Source snapshot: `bed1c24ee70de1569272de3882fbde88211c08b5`
-- License: [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - Creator: https://mihaioltean.github.io
-- Changes: selected a small subset, renamed files, and grouped apple, banana, and orange varieties into three class folders. Original JPEG pixels are unchanged. The subset is distributed under CC BY-SA 4.0.
-- `dataset/`: 60 images per class (180 total), selected from the source Training folder for the workshop's stratified 80/20 split.
-- `external_test/`: 15 images per class (45 total), selected only from the source Test folder for an additional check. It is never used to fit the model.
-- `dataset_provenance.csv` records every source URL, source class, source split, snapshot, and file SHA-256.
+- Source snapshot: `bed1c24ee70de1569272de3882fbde88211c08b5`
+- Licence: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Changes: selected 180 images from the source Training folder, renamed files,
+  and grouped apple, banana and orange varieties into three class folders.
+  Original JPEG pixels are unchanged. This subset is distributed under CC BY-SA 4.0.
 
-These are public dataset images, not photographs collected by the student. Images show centered fruit on standardized white backgrounds. Nearby source frames can look similar; random-split accuracy is likely optimistic for real webcam use. Test with fresh photographs and varied lighting before claiming webcam reliability.
+`dataset.zip` contains `dataset/Apple`, `dataset/Banana` and `dataset/Orange`,
+with 60 images in each folder. These are public dataset images, not photographs
+collected by the student. Nearby source frames may look similar. Random-split
+accuracy can be optimistic for live camera scenes with varied lighting and backgrounds.
+
+The original detailed source records remain available in this repository's Git history.
+See `DATASET_LICENSE.txt` for the licence terms and attribution.
