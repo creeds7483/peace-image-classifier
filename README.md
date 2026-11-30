@@ -6,6 +6,10 @@ This beginner project recognises **Apple, Banana and Orange**.
 
 ## Start in Google Colab
 
+For a simple OpenCV lesson on our assigned topic, open
+[Apple / Banana / Orange in Colab](https://colab.research.google.com/github/creeds7483/peace-image-classifier/blob/main/Team7_Fruit_OpenCV.ipynb).
+It loads our saved model, shows three real fruit predictions, and includes an optional live camera step.
+
 1. Open [Week 2 training](https://colab.research.google.com/drive/1pDn_JkAcelUcaQTdsvB5bhoutZycgVPV).
 2. Choose **Runtime → Run all**. A missing `dataset.zip` downloads automatically from this repository.
 3. Download `model.pkl`, `results.txt` and `confusion_matrix.png`. Save your notebook in Drive.
@@ -55,6 +59,7 @@ three fruits. Physical camera testing remains to be done by the student.
 - `dataset.zip`: labelled images; no extraction step is needed.
 - `train.py`: short local training script.
 - `Week2_Image_Classification.ipynb`, `Week3_Live_Webcam.ipynb`: training and live camera lessons.
+- `Team7_Fruit_OpenCV.ipynb`: a simple OpenCV lesson for Apple, Banana and Orange.
 - `model.pkl`, `results.txt`, `confusion_matrix.png`: measured training outputs.
 - `DATASET_SOURCE.md`, `DATASET_LICENSE.txt`: source attribution and CC BY-SA 4.0 terms.
 
