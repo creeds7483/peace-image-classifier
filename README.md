@@ -7,10 +7,13 @@ This beginner project recognises **Apple, Banana and Orange**.
 ## Start in Google Colab
 
 1. Open [Week 2 training](https://colab.research.google.com/drive/1pDn_JkAcelUcaQTdsvB5bhoutZycgVPV).
-2. Upload `dataset.zip` in Colab's **Files** pane, then run the cells in order.
+2. Choose **Runtime → Run all**. A missing `dataset.zip` downloads automatically from this repository.
 3. Download `model.pkl`, `results.txt` and `confusion_matrix.png`. Save your notebook in Drive.
 4. Open [Week 3 live webcam](https://colab.research.google.com/drive/1-LT39iW0zRu6Qo5Y_YssGhSwpjjnGXJ9).
-   Upload `model.pkl`, run the cells, and click **Start camera**. Click **Stop** when finished.
+   Choose **Runtime → Run all**, then click **Start camera**. A missing `model.pkl` downloads automatically. Click **Stop** when finished.
+
+Downloads use a fixed version of our repository and are checked before use. Existing files stay unchanged.
+To use your own dataset or Week 2 model, upload `dataset.zip` or `model.pkl` in Colab's **Files** pane before **Run all**.
 
 The saved simple Week 2 notebook was executed in Colab under `creedskart@gmail.com`: 144 training images, 36 test images, and 36/36 correct predictions (100%).
 
